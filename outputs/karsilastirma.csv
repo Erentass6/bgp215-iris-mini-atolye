@@ -1,0 +1,4 @@
+﻿Yöntem,Etiket gerekli mi?,Çıktı,Kullanım örneği,Iris sonucu
+Sınıflandırma,Evet,Tür tahmini,E-posta spam filtresi,Test doğruluğu: 92.1%
+K-Means,Hayır,Küme numarası,Banka müşteri segmentasyonu,ARI: 0.620
+IsolationForest,Hayır,Anomali adayı,Fabrika sensör sapması,İşaretlenen örnek: 8/150
