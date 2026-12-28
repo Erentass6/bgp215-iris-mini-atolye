@@ -13,10 +13,9 @@ Kaynak: [scikit-learn `load_iris` belgesi](https://scikit-learn.org/stable/modul
 Python 3.12 ile proje klasöründe:
 
 ```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python iris_atolye.py
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe iris_atolye.py
 ```
 
 Karşılaştırma tablosu `outputs/karsilastirma.csv` dosyasına yazılır. Defteri Google Colab'a yükleyip **Tümünü çalıştır** ile baştan sona çalıştırabilirsiniz. Yerel Jupyter kullanıyorsanız `BGP215_Iris.ipynb` dosyasını açın ve tüm hücreleri sırayla çalıştırın. Defter de aynı göreli yola CSV üretir.
@@ -51,7 +50,7 @@ flowchart TD
 
 ## 0,05 → 0,10 demo provası
 
-Başlangıç değeri `iris_atolye.py` dosyasında ve defterde `CONTAMINATION = 0.05` olarak kalır. Önce mevcut sonucu not edin: **8/150**. Defterde yalnızca bu değeri `0.10` yapın; IsolationForest hücresini ve ardından karşılaştırma/CSV hücresini çalıştırın. Bu çalıştırmada **15/150** görülür. Sunumdan sonra değeri yeniden `0.05` yapıp aynı iki hücreyi çalıştırın; teslim CSV'si varsayılan sonucu içersin.
+Başlangıç değeri `iris_atolye.py` dosyasında ve defterde `CONTAMINATION = 0.05` olarak kalır. Önce mevcut sonucu not edin: **8/150**. Defterin ayrı bir Colab kopyasında yalnızca bu değeri `0.10` yapın; IsolationForest hücresini ve ardından karşılaştırma/CSV hücresini çalıştırın. Bu çalıştırmada **15/150** görülür. Sunumdan sonra değeri yeniden `0.05` yapıp aynı iki hücreyi çalıştırın; teslim CSV'si varsayılan sonucu içersin.
 
 ## Sınırlılıklar
 
@@ -66,8 +65,8 @@ Başlangıç değeri `iris_atolye.py` dosyasında ve defterde `CONTAMINATION = 0
 - `iris_atolye.py`: terminalden çalışan deney.
 - `BGP215_Iris.ipynb`: açıklamalı ve sunum provası içeren defter.
 - `outputs/karsilastirma.csv`: çalıştırma sonucu.
-- `outputs/yedek_sunum.png`: gerçek çalıştırma sonuçlarının sunum için yedek görseli.
+- `yedek_sunum.png`: gerçek çalıştırma sonuçlarının sunum için yedek görseli.
 - `SUNUM_REHBERI.md`: e-postadaki 5 dakikalık süreye göre kısa sunum ve canlı demo akışı.
 - `akis_semasi.md`: ayrı akış şeması.
 - `NOTLAR.md`: gerçekten denenenler, sorunlar/çözümler ve yapay zekâ desteği.
-- `outputs/rapor.pdf`: kısa Türkçe rapor.
+- `rapor.pdf`: kısa Türkçe rapor.
